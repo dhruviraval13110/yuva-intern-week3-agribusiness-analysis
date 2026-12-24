@@ -18,6 +18,7 @@ This project demonstrates a practical data-analysis workflow for crop yield, sea
 - `report/Week_3_Agribusiness_Data_Analysis_Report.docx` — written report
 - `requirements.txt` — dependencies
 
+
 ## Run the notebook
 1. Install Python 3.10 or later.
 2. Run `pip install -r requirements.txt`.
